@@ -98,14 +98,4 @@ http://localhost/stok_barang
    - Manajer: Akses ke laporan dan persetujuan transaksi
    - Staff Gudang: Akses ke input barang masuk/keluar
 
-## Kontribusi
 
-1. Fork repository
-2. Buat branch baru (`git checkout -b fitur-baru`)
-3. Commit perubahan (`git commit -m 'Menambahkan fitur baru'`)
-4. Push ke branch (`git push origin fitur-baru`)
-5. Buat Pull Request
-
-## Lisensi
-
-Proyek ini dilisensikan di bawah [MIT License](LICENSE). 
